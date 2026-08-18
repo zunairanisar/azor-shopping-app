@@ -1,0 +1,13 @@
+Fri May 15 23:07:57 PKT 2026 | User: rameen | Items: Cotton_Trouser (x1) Denim_Jeans (x1) studs (x1)  | Total: Rs. 5000.0 | Payment: CASH ON DELIVERY
+Fri May 15 23:26:25 PKT 2026 | User: rameen | Items: Belt (x1)  | Total: Rs. 1000.0 | Payment: CREDIT CARD
+Fri May 15 23:27:05 PKT 2026 | User: rameen | Items: Belt (x1)  | Total: Rs. 1000.0 | Payment: CREDIT CARD
+Fri May 15 23:40:27 PKT 2026 | User: rameen | Items: Denim_Jeans (x1) Cotton_Trouser (x1)  | Total: Rs. 2500.0 | Payment: CREDIT CARD
+Sat May 16 00:00:21 PKT 2026 | User: rameen | Items: Belt (x1)  | Total: Rs. 1000.0 | Payment: CASH ON DELIVERY
+Sat May 16 01:19:00 PKT 2026 | User: rameen | Items: Denim_Jeans (x3)  | Total: Rs. 4500.0 | Payment: EASYPAISA / JAZZCASH
+Sat May 16 11:29:23 PKT 2026 | User: rameen | Items: Watch (x1) Formal_Pant (x1)  | Total: Rs. 5000.0 | Payment: CASH ON DELIVERY
+Sat May 16 14:16:21 PKT 2026 | User: rameen | Items: Cotton_Trouser (x1) Denim_Jeans (x1)  | Total: Rs. 2500.0 | Payment: EASYPAISA / JAZZCASH
+Sat May 16 14:53:58 PKT 2026 | User: rameen | Items: Denim_Jeans (x1)  | Total: Rs. 1500.0 | Payment: CASH ON DELIVERY
+Sat May 16 15:45:23 PKT 2026 | User: rameen | Items: Denim_Jeans (x1)  | Total: Rs. 1500.0 | Payment: EASYPAISA / JAZZCASH
+Sun May 17 11:57:21 PKT 2026 | User: Zunaira | Items: Tie (x1)  | Total: Rs. 800.0 | Payment: CASH ON DELIVERY
+Fri Jun 19 22:13:16 PKT 2026 | User: Zainab | Items: Cotton_Trouser (x1)  | Total: Rs. 1000.0 | Payment: CASH ON DELIVERY
+Fri Jun 19 22:28:18 PKT 2026 | User: Aisha | Items: Watch (x1)  | Total: Rs. 2000.0 | Payment: CASH ON DELIVERY

@@ -1,0 +1,27 @@
+210,MEN,Shoes,4000
+1002,Men_Clothes,Cotton_Trouser,1000
+1566,Men_Clothes,Denim_Jeans,1500
+2005,WOMEN,sleeper Women,4000
+2006,MEN,Sleeper,2500
+2007,WOMEN,Nosering women,1000
+2008,WOMEN,Heels Women,3000
+2009,WOMEN,earings,2500
+2713,Women_Accessories,Hand-bag,2500
+3142,Men_Accessories,Belt,1000
+3261,Men_Accessories,Watch,2000
+3441,Women_Clothes,Long Frock,2800
+4007,Men_Clothes,T Shirt,1200
+4056,Men_Clothes,Cotton_Shirt,1000
+4188,Women_Clothes,Denim_Jeans,1500
+5126,Men_Clothes,Formal Shirt,1800
+5140,Men_Accessories,Glasses,2500
+5177,Women_Clothes,T-Shirt,1800
+5233,Women_Accessories,Wallet,1500
+5661,Men_Clothes,Formal_Pant,2000
+5721,Women_Accessories,Watch,3000
+5788,Men_Accessories,Wallet,12500
+6123,Men_Accessories,Premium_Watch,3500
+6231,Women_Accessories,Glasses,2500
+6233,Women_Clothes,Button down shirt,2000
+7248,Men_Accessories,Tie,800
+7480,Men_Accessories,Perfume,2800
